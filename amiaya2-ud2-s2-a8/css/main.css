@@ -1,0 +1,290 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  padding: 1rem;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333;
+  background: #f7f7f7;
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.site {
+  max-width: 1200px;
+  margin: auto;
+  background: #fff;
+  overflow: hidden;
+}
+
+/* HOME */
+.home {
+  min-height: 580px;
+  padding: 2rem 2rem 10rem;
+  color: #fff;
+  background:
+    linear-gradient(rgba(21, 54, 57, .78), rgba(21, 54, 57, .82)),
+    radial-gradient(circle at 70% 30%, #6f7b76 0 15%, #31484a 35%, #172e31 75%);
+  display: flex;
+  flex-direction: column;
+}
+
+.home__header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+}
+
+.home__logo {
+  width: 9rem;
+  flex: 0 0 auto;
+}
+
+.home__logo img {
+  display: block;
+}
+
+.home__nav {
+  flex: 1;
+  max-width: 760px;
+}
+
+.home__menu {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.home__menu-item {
+  list-style-type: none;
+  text-transform: uppercase;
+  font-size: .78rem;
+  letter-spacing: .08rem;
+}
+
+.home__menu-item a {
+  display: block;
+  padding: .5rem .35rem;
+}
+
+.home__menu-item a:hover {
+  color: #6cd4d6;
+}
+
+.home__content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  padding: 7rem 1rem 2rem;
+}
+
+.home__content-item {
+  padding: 1rem;
+}
+
+.home__content h1,
+.button {
+  text-transform: uppercase;
+}
+
+.home__content h1 {
+  font-size: clamp(2rem, 5vw, 4.4rem);
+  font-weight: 300;
+  letter-spacing: .05em;
+}
+
+.home__content p {
+  font-style: italic;
+  color: #d3dddd;
+}
+
+.button {
+  display: inline-block;
+  padding: .8rem 1.4rem;
+  border: 1px solid #fff;
+  font-size: .75rem;
+  letter-spacing: .08em;
+}
+
+/* SERVICES */
+.services {
+  padding: 5rem 2rem;
+}
+
+.services__header {
+  text-align: center;
+  padding-bottom: 3rem;
+}
+
+.services__title,
+.about h2,
+.portfolio h2,
+.contact h2 {
+  text-transform: uppercase;
+  font-size: 2rem;
+  font-weight: 400;
+}
+
+.services__subtitle {
+  margin-top: .5rem;
+  color: #888;
+  text-transform: uppercase;
+  font-size: .78rem;
+}
+
+.services__content {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.service-card {
+  flex: 1;
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
+
+.service-card > * {
+  width: 90%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.service-card__icon {
+  width: 15%;
+  min-width: 52px;
+  max-width: 76px;
+  display: block;
+  margin-bottom: 1.2rem;
+}
+
+.service-card__title {
+  text-transform: uppercase;
+  color: #15a7a5;
+  font-size: 1rem;
+  padding-bottom: .8rem;
+}
+
+.service-card__text {
+  line-height: 1.7;
+  color: #777;
+  font-size: .92rem;
+}
+
+/* EXTRA SECTIONS */
+.about,
+.portfolio,
+.contact {
+  padding: 5rem 2rem;
+  text-align: center;
+}
+
+.about {
+  background: #f1f5f4;
+}
+
+.about p,
+.contact p {
+  margin-top: 1rem;
+  color: #777;
+}
+
+.portfolio__grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.portfolio__item {
+  flex: 1 1 220px;
+  min-height: 160px;
+  display: grid;
+  place-items: center;
+  background: #dde7e6;
+  color: #315153;
+  text-transform: uppercase;
+}
+
+.footer {
+  padding: 2rem;
+  background: #203d3f;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.footer__logo {
+  width: 9rem;
+}
+
+@media screen and (max-width: 760px) {
+  body {
+    padding: 0;
+  }
+
+  .home {
+    min-height: 620px;
+    padding: 1.5rem 1rem 5rem;
+  }
+
+  .home__header {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .home__logo {
+    width: 7rem;
+  }
+
+  .home__menu {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .home__menu-item {
+    flex: 0 1 auto;
+  }
+
+  .home__content {
+    padding: 4rem .5rem 1rem;
+  }
+
+  .services__content {
+    flex-direction: column;
+  }
+
+  .service-card {
+    max-width: 420px;
+    margin: auto;
+  }
+
+  .service-card__icon {
+    width: 18%;
+  }
+
+  .footer {
+    flex-direction: column;
+    text-align: center;
+  }
+}
